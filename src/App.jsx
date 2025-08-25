@@ -2,7 +2,7 @@ import React from 'react';
 
 const App = () => {
   return (
-    <div>
+    <div class="text-3xl font-bold underline">
       hi there
     </div>
   );
